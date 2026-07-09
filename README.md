@@ -16,6 +16,10 @@ Track time across multiple cities, manage favorite locations, and experience a s
 </p>
 
 ---
+# 🌐 Live Demo
+
+https://prawin-chronosphere-world-clock.vercel.app/
+---
 
 # ✨ Features
 
@@ -223,12 +227,6 @@ npm run preview
 - Drag & Drop Clock Ordering
 - Export / Import Dashboard
 - Multi-language Support
-
----
-
-# 🌐 Live Demo
-
-**Coming Soon**
 
 ---
 
