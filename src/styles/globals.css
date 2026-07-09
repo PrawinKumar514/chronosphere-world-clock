@@ -1,0 +1,321 @@
+/* ==========================================================
+   CHRONOSPHERE
+   Global Styles
+   ========================================================== */
+
+/* ==========================
+   CSS Variables
+========================== */
+
+:root {
+    --neon: #00ff88;
+    --neon-dark: #00cc66;
+    --glass: rgba(255,255,255,.03);
+    --glass-light: rgba(255,255,255,.72);
+}
+
+/* ==========================
+   Text Glow
+========================== */
+
+.glow-text{
+    text-shadow:
+        0 0 10px rgba(0,255,136,.20),
+        0 0 25px rgba(0,255,136,.10),
+        0 0 45px rgba(0,255,136,.05);
+}
+
+.glow-soft{
+    text-shadow:
+        0 0 8px rgba(0,255,136,.10);
+}
+
+/* ==========================
+   Neon Borders
+========================== */
+
+.neon-border{
+    border:1px solid rgba(0,255,136,.18);
+    box-shadow:
+        inset 0 0 20px rgba(0,255,136,.02),
+        0 0 20px rgba(0,255,136,.05);
+}
+
+.neon-border-hover{
+    transition:.25s ease;
+}
+
+.neon-border-hover:hover{
+
+    border-color:rgba(0,255,136,.45);
+
+    box-shadow:
+
+        inset 0 0 25px rgba(0,255,136,.05),
+
+        0 0 30px rgba(0,255,136,.12);
+}
+
+/* ==========================
+   Glass Cards
+========================== */
+
+.glass-card{
+
+    background:var(--glass);
+
+    backdrop-filter:blur(18px);
+
+    -webkit-backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.06);
+
+    box-shadow:
+
+        0 12px 40px rgba(0,0,0,.25);
+}
+
+.light .glass-card{
+
+    background:var(--glass-light);
+
+    border:1px solid rgba(0,0,0,.06);
+
+    box-shadow:
+
+        0 10px 30px rgba(0,0,0,.08);
+}
+
+/* ==========================
+   Background Grid
+========================== */
+
+.grid-bg{
+
+    background-image:
+
+        linear-gradient(
+
+            rgba(0,255,136,.02) 1px,
+
+            transparent 1px
+
+        ),
+
+        linear-gradient(
+
+            90deg,
+
+            rgba(0,255,136,.02) 1px,
+
+            transparent 1px
+
+        );
+
+    background-size:32px 32px;
+
+}
+
+/* ==========================
+   Noise Overlay
+========================== */
+
+.noise-overlay{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.noise-overlay::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    pointer-events:none;
+
+    opacity:.018;
+
+    background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+
+    background-size:256px;
+
+}
+
+/* ==========================
+   Neon Shadows
+========================== */
+
+.shadow-neon{
+
+    box-shadow:
+
+        0 0 15px rgba(0,255,136,.15),
+
+        0 0 45px rgba(0,255,136,.05);
+
+}
+
+/* ==========================
+   Card Hover
+========================== */
+
+.card-lift{
+
+    transition:
+
+        transform .25s ease,
+
+        box-shadow .25s ease;
+
+}
+
+.card-lift:hover{
+
+    transform:
+
+        translateY(-5px);
+
+    box-shadow:
+
+        0 12px 40px rgba(0,0,0,.35);
+
+}
+
+/* ==========================
+   Scrollbar
+========================== */
+
+.scrollbar-thin{
+
+    scrollbar-width:thin;
+
+    scrollbar-color:
+
+        rgba(0,255,136,.25)
+
+        transparent;
+
+}
+
+.scrollbar-thin::-webkit-scrollbar{
+
+    width:6px;
+
+    height:6px;
+
+}
+
+.scrollbar-thin::-webkit-scrollbar-track{
+
+    background:transparent;
+
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb{
+
+    background:rgba(0,255,136,.25);
+
+    border-radius:999px;
+
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb:hover{
+
+    background:rgba(0,255,136,.45);
+
+}
+
+/* ==========================
+   Selection
+========================== */
+
+::selection{
+
+    background:rgba(0,255,136,.25);
+
+    color:white;
+
+}
+
+/* ==========================
+   Focus
+========================== */
+
+.focus-ring:focus-visible{
+
+    outline:2px solid var(--neon);
+
+    outline-offset:2px;
+
+}
+
+/* ==========================
+   Theme Transition
+========================== */
+
+.transition-theme{
+
+    transition:
+
+        background-color .3s,
+
+        color .3s,
+
+        border-color .3s,
+
+        box-shadow .3s,
+
+        opacity .3s;
+
+}
+
+/* ==========================
+   Utility
+========================== */
+
+.no-select{
+
+    user-select:none;
+
+}
+
+.pointer{
+
+    cursor:pointer;
+
+}
+
+.full-center{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.text-gradient{
+
+    background:linear-gradient(
+
+        90deg,
+
+        #00ff88,
+
+        #00d4ff
+
+    );
+
+    -webkit-background-clip:text;
+
+    background-clip:text;
+
+    color:transparent;
+
+}

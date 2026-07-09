@@ -1,0 +1,271 @@
+/* ==========================================================
+   CHRONOSPHERE
+   Responsive Utilities
+========================================================== */
+
+/* ==========================
+   Extra Small Devices
+========================== */
+
+@media (max-width:480px){
+
+    .text-hero{
+        font-size:2.4rem;
+        line-height:1.1;
+    }
+
+    .clock-card{
+        padding:1rem;
+        border-radius:18px;
+    }
+
+    .clock-digital{
+        font-size:1.8rem;
+    }
+
+    .clock-analog{
+        width:80px;
+        height:80px;
+    }
+
+    .stats-grid{
+        grid-template-columns:repeat(2,1fr);
+        gap:.75rem;
+    }
+
+    .controls-row{
+        display:flex;
+        flex-wrap:wrap;
+        gap:.75rem;
+    }
+
+    .hide-mobile{
+        display:none !important;
+    }
+
+}
+
+/* ==========================
+   Tablets
+========================== */
+
+@media (min-width:481px) and (max-width:768px){
+
+    .text-hero{
+        font-size:3.4rem;
+    }
+
+    .clock-digital{
+        font-size:2.6rem;
+    }
+
+    .clock-analog{
+        width:100px;
+        height:100px;
+    }
+
+}
+
+/* ==========================
+   Small Laptops
+========================== */
+
+@media (min-width:769px) and (max-width:1024px){
+
+    .text-hero{
+        font-size:4.6rem;
+    }
+
+    .clock-digital{
+        font-size:3rem;
+    }
+
+    .clock-analog{
+        width:120px;
+        height:120px;
+    }
+
+}
+
+/* ==========================
+   Large Screens
+========================== */
+
+@media (min-width:1440px){
+
+    .container-xl{
+
+        max-width:1600px;
+
+        margin:auto;
+
+    }
+
+    .clock-digital{
+
+        font-size:4rem;
+
+    }
+
+}
+
+/* ==========================
+   Landscape Phones
+========================== */
+
+@media (orientation:landscape) and (max-height:600px){
+
+    .hero-section{
+
+        min-height:65vh;
+
+        padding:2rem 0;
+
+    }
+
+    .clock-card{
+
+        padding:.75rem;
+
+    }
+
+    .clock-analog{
+
+        width:70px;
+
+        height:70px;
+
+    }
+
+}
+
+/* ==========================
+   Touch Devices
+========================== */
+
+@media (hover:none){
+
+    .hover-lift:hover,
+
+    .hover-scale:hover,
+
+    .hover-glow:hover{
+
+        transform:none;
+
+        box-shadow:none;
+
+        filter:none;
+
+    }
+
+}
+
+/* ==========================
+   Retina Displays
+========================== */
+
+@media (-webkit-min-device-pixel-ratio:2),
+(min-resolution:192dpi){
+
+    .retina-border{
+
+        border-width:.5px;
+
+    }
+
+}
+
+/* ==========================
+   Reduced Motion
+========================== */
+
+@media (prefers-reduced-motion:reduce){
+
+    *,
+
+    *::before,
+
+    *::after{
+
+        animation:none !important;
+
+        transition:none !important;
+
+        scroll-behavior:auto !important;
+
+    }
+
+}
+
+/* ==========================
+   Color Scheme
+========================== */
+
+@media (prefers-color-scheme:dark){
+
+    .light-only{
+
+        display:none !important;
+
+    }
+
+}
+
+@media (prefers-color-scheme:light){
+
+    .dark-only{
+
+        display:none !important;
+
+    }
+
+}
+
+/* ==========================
+   Print
+========================== */
+
+@media print{
+
+    body{
+
+        background:#fff !important;
+
+        color:#000 !important;
+
+    }
+
+    .no-print{
+
+        display:none !important;
+
+    }
+
+    .print-only{
+
+        display:block !important;
+
+    }
+
+    .clock-card{
+
+        page-break-inside:avoid;
+
+        border:1px solid #ccc;
+
+        box-shadow:none !important;
+
+        background:white !important;
+
+    }
+
+    .clock-digital{
+
+        color:#000 !important;
+
+        text-shadow:none !important;
+
+    }
+
+}
